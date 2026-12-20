@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CobraDetailz | Rezervacije</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+    <header>
+
+        <div class="container navbar">
+
+            <a href="#pocetna" class="logo">
+                COBRA<span>DETAILZ</span>
+            </a>
+
+            <nav>
+
+                <ul>
+
+                    <li>
+                        <a href="#pocetna">Početna</a>
+                    </li>
+
+                    <li>
+                        <a href="#zakazivanje">Zakazivanje</a>
+                    </li>
+
+                    <li>
+                        <a href="#rezervacije">Rezervacije</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <main class="container" id="pocetna">
+
+
+
+        <section class="uvod">
+
+            <p class="oznaka">AUTO DETAILING STUDIO</p>
+
+            <h1>Upravljanje rezervacijama</h1>
+
+            <p>
+                Zakazivanje usluga i pregled dnevnog rasporeda
+                auto-detailing salona.
+            </p>
+
+        </section>
+
+
+
+        <div class="glavni-raspored">
+
+
+
+            <section class="kartica" id="zakazivanje">
+
+                <h2>Nova rezervacija</h2>
+
+                <p class="opis">
+                    Unesite podatke o klijentu i izaberite uslugu.
+                </p>
+
+
+                <form id="formaRezervacije">
+
+
+
+                    <div class="polje">
+
+                        <label for="ime">
+                            Ime i prezime klijenta
+                        </label>
+
+                        <input
+                            type="text"
+                            id="ime"
+                            name="ime"
+                            placeholder="Unesite ime klijenta"
+                            minlength="2"
+                            maxlength="50"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="red">
+
+                        <div class="polje">
+
+                            <label for="datum">
+                                Datum rezervacije
+                            </label>
+
+                            <input
+                                type="date"
+                                id="datum"
+                                name="datum"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="polje">
+
+                            <label for="sat">
+                                Termin
+                            </label>
+
+                            <select id="sat" name="sat" required>
+
+                                <option value="">
+                                    Izaberite termin
+                                </option>
+
+                                <option value="9">09:00</option>
+
+                                <option value="10">10:00</option>
+
+                                <option value="11">11:00</option>
+
+                                <option value="12">12:00</option>
+
+                                <option value="13">13:00</option>
+
+                                <option value="14">14:00</option>
+
+                                <option value="15">15:00</option>
+
+                                <option value="16">16:00</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="polje">
+
+                        <label for="usluga">
+                            Izaberite uslugu
+                        </label>
+
+                        <select
+                            id="usluga"
+                            name="usluga"
+                            required
+                        >
+
+                            <option value="">
+                                Izaberite uslugu
+                            </option>
+
+                            <option value="1">
+                                Pranje automobila - 1.200 RSD
+                            </option>
+
+                            <option value="2">
+                                Poliranje automobila - 3.000 RSD
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+
+                    <div class="polje">
+
+                        <p class="naziv-polja">
+                            Dodatne usluge
+                        </p>
+
+                        <label class="dodatna-usluga">
+
+                            <input
+                                type="checkbox"
+                                id="vosak"
+                                name="vosak"
+                            >
+
+                            <span>Voskiranje automobila</span>
+
+                            <strong>+500 RSD</strong>
+
+                        </label>
+
+                    </div>
+
+
+
+                    <div class="ukupna-cena">
+
+                        <span>Ukupna cena</span>
+
+                        <strong id="ukupnaCena">
+                            0 RSD
+                        </strong>
+
+                    </div>
+
+
+
+                    <button
+                        type="submit"
+                        id="dugmeZakazi"
+                        class="btn-primary"
+                        disabled
+                    >
+
+                        Zakaži termin
+
+                    </button>
+
+
+
+                    <p
+                        id="poruka"
+                        class="poruka"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+            </section>
+
+
+
+            <aside class="informacije">
+
+
+
+                <section class="kartica">
+
+                    <h2>Cenovnik usluga</h2>
+
+                    <p class="opis">
+                        Pregled dostupnih usluga i cena.
+                    </p>
+
+
+                    <div id="cenovnik">
+
+                        <div class="stavka">
+
+                            <span>Pranje automobila</span>
+
+                            <strong>1.200 RSD</strong>
+
+                        </div>
+
+                        <div class="stavka">
+
+                            <span>Poliranje automobila</span>
+
+                            <strong>3.000 RSD</strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stavka">
+
+                        <span>Voskiranje</span>
+
+                        <strong>500 RSD</strong>
+
+                    </div>
+
+                </section>
+
+
+
+                <section class="kartica">
+
+                    <h2>Informacije o salonu</h2>
+
+                    <div class="stavka">
+
+                        <span>Radno vreme</span>
+
+                        <strong>09:00 - 17:00</strong>
+
+                    </div>
+
+
+                    <div class="stavka">
+
+                        <span>Trajanje usluge</span>
+
+                        <strong>60 minuta</strong>
+
+                    </div>
+
+
+                    <div class="stavka">
+
+                        <span>Poslednji termin</span>
+
+                        <strong>16:00</strong>
+
+                    </div>
+
+
+                    <div class="napomena">
+
+                        <p>
+                            Za svaki termin moguće je zakazati
+                            samo jedno vozilo.
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </aside>
+
+        </div>
+
+
+
+        <section class="kartica pregled" id="rezervacije">
+
+            <div class="zaglavlje-tabele">
+
+                <div>
+
+                    <h2>Pregled rezervacija</h2>
+
+                    <p class="opis">
+                        Pregled zakazanih termina za izabrani datum.
+                    </p>
+
+                </div>
+
+
+                <div class="filter">
+
+                    <label for="filterDatum">
+                        Izaberite datum
+                    </label>
+
+                    <input
+                        type="date"
+                        id="filterDatum"
+                        name="filterDatum"
+                    >
+
+                </div>
+
+            </div>
+
+
+
+            <div class="tabela-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Termin</th>
+                            <th>Klijent</th>
+                            <th>Usluga</th>
+                            <th>Vosak</th>
+                            <th>Cena</th>
+                            <th>Akcija</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="tabelaRezervacija">
+
+                        <tr>
+
+                            <td colspan="6" class="prazna-tabela">
+
+                                Izaberite datum za pregled rezervacija.
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>
+                © 2026 CobraDetailz
+            </p>
+
+            <p>
+                Sistem za upravljanje rezervacijama
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
